@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Historical Project — No Longer Maintained (Archiving)**
+>
+> **Observables-JS** (`observable.js`) is a historical JavaScript Observer-pattern experiment from 2012 using property getters and setters (`Observable` and `OnAnyChange`) to watch plain object properties for changes. It is no longer actively maintained and is being archived for historical reference only.
+
+---
+
 Observables-JS
 ==============
 
